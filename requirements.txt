@@ -1,0 +1,6 @@
+streamlit==3.39.0
+langchain==0.3.21
+langchain-openai==0.3.28
+langchain-core==0.3.72
+langchain-community==0.3.20
+python-dotenv==1.1.1
